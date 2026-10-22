@@ -1,7 +1,25 @@
 [
     {
+        "name":"Cornerstone",
+        "main_img":"images/Prints/Cornerstone.jpg",
+        "blurb":"5x7 Alex Turner portrait inspired by his look in the Cornerstone music video",
+        "eBayurl":"https://www.ebay.com/itm/860071107554?var&stype=1&widget_ver=artemis&media=COPY",
+        "gallery":
+        [
+        ]
+    },
+    {
+        "name":"Whatever People Say I Am, That's What I'm Not",
+        "main_img":"images/Prints/Whatever People Say.jpg",
+        "blurb":"Graphic inspired by Arctic Monkeys' \"Whatever People Say I am, That's What I'm Not\" album",
+        "eBayurl":"https://www.ebay.com/itm/860071087486?var&stype=1&widget_ver=artemis&media=COPY",
+        "gallery":
+        [
+        ]
+    },
+    {
         "name":"Green Fish",
-        "main_img":"images/Prints/Fish 2 Final .jpeg",
+        "main_img":"images/Prints/Fish 2 Final.jpeg",
         "blurb":"Coming soon! (Email me for more information)",
         "eBayurl":"",
         "gallery":
