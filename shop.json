@@ -1,5 +1,26 @@
 [
     {
+        "name":"Blue Fish",
+        "main_img":"images/Prints/BlueFishNewCloseup.jpg",
+        "blurb":"A platter of colorful fish, made with acrylic markers",
+        "eBayurl":"https://www.ebay.com/itm/860216866343?var&stype=1&widget_ver=artemis&media=COPY",
+        "gallery":
+        [
+            "images/Prints/BlueFishNewFull.jpg",
+            "images/Prints/BlueFishNewCloseup.jpg",
+            "images/Prints/BlueFishNewCloseup2.jpg"
+        ]
+    },
+    {
+        "name":"Gas Station",
+        "main_img":"images/Prints/GasStation.jpg",
+        "blurb":"Landscape of a quiet, classic Sinclair gas station featuring a vintage truck",
+        "eBayurl":"https://www.ebay.com/itm/860216860079?var&stype=1&widget_ver=artemis&media=COPY",
+        "gallery":
+        [
+        ]
+    },
+    {
         "name":"Cornerstone",
         "main_img":"images/Prints/Cornerstone.jpg",
         "blurb":"5x7 Alex Turner portrait inspired by his look in the Cornerstone music video",
@@ -20,15 +41,6 @@
     {
         "name":"Green Fish",
         "main_img":"images/Prints/Fish 2 Final.jpeg",
-        "blurb":"Coming soon! (Email me for more information)",
-        "eBayurl":"",
-        "gallery":
-        [
-        ]
-    },
-    {
-        "name":"Blue Fish",
-        "main_img":"images/Prints/IMG_2319_SnapseedCopy.jpg",
         "blurb":"Coming soon! (Email me for more information)",
         "eBayurl":"",
         "gallery":
