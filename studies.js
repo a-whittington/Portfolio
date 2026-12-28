@@ -27,7 +27,7 @@ const displayGallery = (json) => {
     })
 }
 
-fetch('./traditional.json')
+fetch('./images/portfolio/studies/gallery.json')
     .then(response => response.json())
     .then(json => displayGallery(json))
 
