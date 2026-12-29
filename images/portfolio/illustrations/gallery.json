@@ -1,28 +1,56 @@
 [
 {
-	"name":"Sagittarius",
+	"name":"Aquarius",
 	"blurb":"",
-	"localurl":"images/portfolio/illustrations/1/Sagittarius.jpg"
+	"localurl":"images/portfolio/illustrations/1/Aquarius.jpg"
+},{
+	"name":"ArcticMonkeysShirtDesign",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/ArcticMonkeysShirtDesign.jpg"
 },{
 	"name":"Aries",
 	"blurb":"",
 	"localurl":"images/portfolio/illustrations/1/Aries.jpg"
 },{
-	"name":"Aquarius",
-	"blurb":"",
-	"localurl":"images/portfolio/illustrations/1/Aquarius.jpg"
-},{
 	"name":"Cancer",
 	"blurb":"",
 	"localurl":"images/portfolio/illustrations/1/Cancer.jpg"
 },{
+	"name":"Capricorn",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Capricorn.jpg"
+},{
+	"name":"Chopped",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Chopped.jpg"
+},{
+	"name":"Curly",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Curly.jpg"
+},{
+	"name":"Fish Final ",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Fish Final .jpeg"
+},{
+	"name":"GTA VI Jason",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/GTA VI Jason.jpg"
+},{
+	"name":"Gemini",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Gemini.jpg"
+},{
+	"name":"Get Cracking",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Get Cracking.jpg"
+},{
+	"name":"Just a Little Time",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Just a Little Time.jpg"
+},{
 	"name":"Leo",
 	"blurb":"",
 	"localurl":"images/portfolio/illustrations/1/Leo.jpg"
-},{
-	"name":"Scorpio",
-	"blurb":"",
-	"localurl":"images/portfolio/illustrations/1/Scorpio.jpg"
 },{
 	"name":"Libra",
 	"blurb":"",
@@ -32,32 +60,72 @@
 	"blurb":"",
 	"localurl":"images/portfolio/illustrations/1/Pisces.jpg"
 },{
-	"name":"Virgo",
+	"name":"Sagittarius",
 	"blurb":"",
-	"localurl":"images/portfolio/illustrations/1/Virgo.jpg"
+	"localurl":"images/portfolio/illustrations/1/Sagittarius.jpg"
 },{
-	"name":"Gemini",
+	"name":"Samurai",
 	"blurb":"",
-	"localurl":"images/portfolio/illustrations/1/Gemini.jpg"
+	"localurl":"images/portfolio/illustrations/1/Samurai.jpg"
 },{
-	"name":"Untitled_Artwork(1)",
+	"name":"Scorpio",
 	"blurb":"",
-	"localurl":"images/portfolio/illustrations/1/Untitled_Artwork(1).jpg"
-},{
-	"name":"Capricorn",
-	"blurb":"",
-	"localurl":"images/portfolio/illustrations/1/Capricorn.jpg"
+	"localurl":"images/portfolio/illustrations/1/Scorpio.jpg"
 },{
 	"name":"Taurus",
 	"blurb":"",
 	"localurl":"images/portfolio/illustrations/1/Taurus.jpg"
 },{
+	"name":"The Eyes of God",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/The Eyes of God.jpg"
+},{
+	"name":"The Kobayashis",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/The Kobayashis.jpg"
+},{
+	"name":"Think For Yourself - Textless",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Think For Yourself - Textless.jpg"
+},{
+	"name":"Virgo",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/1/Virgo.jpg"
+},{
 	"name":"Chainsaw Man",
 	"blurb":"",
 	"localurl":"images/portfolio/illustrations/2/Chainsaw Man.jpg"
 },{
+	"name":"Horseman_Final1",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/2/Horseman_Final1.jpg"
+},{
+	"name":"Horseman_Final2",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/2/Horseman_Final2.jpg"
+},{
+	"name":"Horseman_Final3",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/2/Horseman_Final3.jpg"
+},{
+	"name":"Man In The Yellow Shirt",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/2/Man In The Yellow Shirt.JPG"
+},{
+	"name":"Pitt_Art",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/2/Pitt_Art.jpg"
+},{
+	"name":"GetJinxed",
+	"blurb":"",
+	"localurl":"images/portfolio/illustrations/3/GetJinxed.jpg"
+},{
 	"name":"No Smoke",
 	"blurb":"",
 	"localurl":"images/portfolio/illustrations/3/No Smoke.jpg"
+},{
+	"name":"",
+	"blurb":"",
+	"localurl":""
 }
 ]
