@@ -31,31 +31,20 @@ jobs:
           AFTER: ${{ github.sha }}
         run: |
           dirs=$(
-            git diff --diff-filter=A --name-only "$BEFORE" "$AFTER" \
+            git diff --diff-filter=ACMR --name-only "$BEFORE" "$AFTER" \
             | grep '^images/portfolio/' \
             | awk -F/ 'NF >= 4 { print $1 "/" $2 "/" $3 }' \
             | sort -u
           )
+      
+          echo "Detected directories:"
+          echo "$dirs"
       
           {
             echo "dirs<<EOF"
             echo "$dirs"
             echo "EOF"
           } >> "$GITHUB_OUTPUT"
-              id: changed_dirs
-              run: |
-                dirs=$(
-                  git diff --diff-filter=ACMR --name-only HEAD^ HEAD \
-                  | grep '^images/portfolio/' \
-                  | awk -F/ 'NF >= 4 { print $1 "/" $2 "/" $3 }' \
-                  | sort -u
-                )
-      
-                {
-                  echo "dirs<<EOF"
-                  echo "$dirs"
-                  echo "EOF"
-                } >> "$GITHUB_OUTPUT"
            
       # - name: Debug output
       #   run: |
